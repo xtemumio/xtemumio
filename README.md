@@ -1,18 +1,18 @@
 <h1 align="center">Paolo Martucci</h1>
 
 <h3 align="center">
-Software Developer · Automotive · Kotlin · Python
+Android Developer · Kotlin · Kotlin Multiplatform
 </h3>
 
 <p align="center">
   <a href="https://paolomartucci.it">
     <img src="https://img.shields.io/badge/Portfolio-paolomartucci.it-2196F3?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
-  <a href="https://www.linkedin.com/in/paolo-martucci-486a14274/">
+  <a href="https://www.linkedin.com/in/paolomartucci">
     <img src="https://img.shields.io/badge/LinkedIn-Paolo%20Martucci-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:mpaolo025@gmail.com">
-    <img src="https://img.shields.io/badge/Email-mpaolo025%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-Scrivimi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
@@ -20,149 +20,69 @@ Software Developer · Automotive · Kotlin · Python
 
 ## Chi sono
 
-Sono Paolo Martucci, Software Developer con esperienza nello sviluppo di applicazioni e strumenti software in ambito automotive.
+Android Developer con oltre 3 anni di esperienza in **Kotlin**, maturata in consulenza per clienti come **Stellantis** (automotive) e **Nexi** (pagamenti digitali).
 
-Nel mio percorso professionale ho lavorato principalmente con **Kotlin**, **Python**, **Git/GitHub**, testing e integrazione con sistemi automotive e hardware.
-
-Mi interessa in particolare lo sviluppo di soluzioni software affidabili, la risoluzione dei problemi, l'automazione dei processi e il miglioramento continuo della qualità del codice.
+Mi occupo di nuove funzionalità, risoluzione di bug, refactoring e test, spesso a contatto con l'hardware: terminali di pagamento, centraline e rete CAN.
 
 ---
 
 ## Esperienza
 
+### Android Developer · IT Consulting
+
+**Napoli · Novembre 2026 – oggi** · Cliente: Nexi, team SmartPOS
+
+- Sviluppo e manutenzione di app Android in **Kotlin** per terminali di pagamento
+- Flussi di pagamento e test sul dispositivo
+- Analisi dei bug e integrazione con servizi REST
+- Test unitari con Hilt, code review, Gradle e gestione delle release
+
 ### Software Developer · NetCom Group
 
-**Napoli, Italia · Settembre 2023 – oggi**
+**Napoli · Settembre 2023 – Ottobre 2026** · Cliente: Stellantis
 
-Attività principali:
-
-- Sviluppo e manutenzione di applicazioni software in **Kotlin**
-- Sviluppo software per il settore **automotive**
-- Analisi e risoluzione di bug
-- Refactoring e miglioramento della qualità del codice
-- Sviluppo e manutenzione di test
-- Utilizzo di **Git e GitHub** per il versionamento
-- Esperienza con **reti CAN e centraline elettroniche**
-- Sviluppo di strumenti di **automazione in Python**
-- Integrazione tra software, hardware e sistemi automotive
-- Collaborazione in team secondo metodologia **Agile / Scrum**
-
----
-
-## Competenze
-
-### Linguaggi
-
-<p>
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-</p>
-
-### Automotive & Automazione
-
-<p>
-  <img src="https://img.shields.io/badge/CAN-2196F3?style=flat-square" alt="CAN" />
-  <img src="https://img.shields.io/badge/python--CAN-306998?style=flat-square&logo=python&logoColor=white" alt="python-CAN" />
-  <img src="https://img.shields.io/badge/Vector-1E88E5?style=flat-square" alt="Vector" />
-  <img src="https://img.shields.io/badge/Automazione-2196F3?style=flat-square" alt="Automazione" />
-  <img src="https://img.shields.io/badge/ETM-263238?style=flat-square" alt="ETM" />
-  <img src="https://img.shields.io/badge/ECU-263238?style=flat-square" alt="ECU" />
-</p>
-
-### Android & Software Development
-
-<p>
-  <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/REST%20API-0277BD?style=flat-square" alt="REST API" />
-</p>
-
-### Testing & Quality
-
-- Kotest
-- MockK
-- SonarQube
-- Code review
-- Refactoring
-- Unit testing
-
-### Metodologie
-
-- Agile
-- Scrum
-- Sprint planning
-- Collaborazione in team
-- Problem solving
+- Sviluppo di applicazioni **Kotlin** in ambito automotive, su UI e logica applicativa
+- Refactoring da classi statiche a pattern object-oriented
+- Test unitari con Kotest e MockK, code coverage con SonarQube
+- Lavoro a contatto con **rete CAN e centraline elettroniche**
+- Strumenti di automazione in **Python** per la misurazione dei KPI
 
 ---
 
 ## Progetti
 
-### KPI Automation & CAN Control
+### Garage
 
-Strumento professionale sviluppato in **Python** per automatizzare la misurazione delle KPI delle applicazioni a ogni rilascio.
+Registro di auto e moto per **Android, desktop e web**: interventi, scadenze, rifornimenti e spese, con promemoria. Interfaccia condivisa in Compose, server in Kotlin e oltre 70 test automatici.
 
-Il sistema permette di interagire con l'hardware automotive attraverso **python-CAN**, controllando centraline **ETM ed ECU** tramite strumenti **Vector** e canali CAN virtualizzati.
+`Kotlin Multiplatform` · `Compose Multiplatform` · `Ktor` · `SQLite` · `Coroutines`
 
-**Tecnologie principali**
+[Guarda il progetto sul portfolio](https://paolomartucci.it)
 
-`Python` · `python-CAN` · `CAN` · `Vector` · `ETM` · `ECU` · `Automazione`
+### App segnapunti per tennis e padel
+
+Punteggio in tempo reale, ricerca nel regolamento e statistiche.
+
+`Kotlin Multiplatform`
 
 ---
 
-### GitHub Repository Explorer
+## Competenze
 
-Applicazione Android sviluppata in **Kotlin** per esplorare i repository e il profilo GitHub dell'utente.
+**Android e Kotlin:** Kotlin, Android SDK, Kotlin Multiplatform, Jetpack Compose, Coroutines, MVVM, Hilt / Dagger, OkHttp, Retrofit, Firebase
 
-Funzionalità principali:
+**Test e qualità:** Kotest, MockK, SonarQube, code review, refactoring
 
-- Login tramite GitHub OAuth
-- Visualizzazione dei repository
-- Dettagli e statistiche dei repository
-- Visualizzazione del profilo GitHub
-- Integrazione con GitHub API
-- Architettura MVVM
-- Chiamate API tramite Retrofit
+**Automotive e automazione:** Python, python-CAN, rete CAN, centraline (ECU)
 
-**Tecnologie principali**
-
-`Kotlin` · `Android` · `Retrofit` · `GitHub OAuth` · `GitHub API` · `MVVM`
-
-**Repository**
-
-[GitHub Repository Explorer](https://github.com/xtemumio/GitHubRepo)
+**Strumenti e metodo:** Git, GitHub, Gradle, Android Studio, Jira, Agile / Scrum
 
 ---
 
 ## Formazione
 
-**ITIS Francesco Giordani · Caserta**
-
-Diploma in **Informatica e Telecomunicazioni**
-
-**2018 – 2022**
+**ITIS Francesco Giordani, Caserta** · Diploma in Informatica e Telecomunicazioni · 2018 – 2022
 
 ---
 
-## Contatti
-
-📧 **Email:** [mpaolo025@gmail.com](mailto:mpaolo025@gmail.com)
-
-📍 **Località:** San Nicola la Strada (CE), Italia
-
-💼 **LinkedIn:** [linkedin.com/in/paolo-martucci-486a14274](https://www.linkedin.com/in/paolo-martucci-486a14274/)
-
-🌐 **Portfolio:** [paolomartucci.it](https://paolomartucci.it)
-
-💻 **GitHub:** [github.com/xtemumio](https://github.com/xtemumio)
-
----
-
-<p align="center">
-  <a href="https://paolomartucci.it">
-    Visita il mio portfolio →
-  </a>
-</p>
+San Nicola la Strada (CE) · Disponibile in tutta Italia e da remoto
